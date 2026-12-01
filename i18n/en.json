@@ -1,0 +1,14 @@
+{
+  "title": "Radio Adapters",
+  "preset.usb": "USB only",
+  "preset.internal": "Internal",
+  "preset.all": "All",
+  "section.bluetooth": "Bluetooth",
+  "section.wifi": "Wi-Fi",
+  "source.usb": "USB",
+  "source.internal": "Motherboard",
+  "state.hardBlocked": "Hardware switch off",
+  "empty": "No wireless adapters found",
+  "tooltip.prefix": "Radios: %1",
+  "tooltip.none": "Radios: all off"
+}

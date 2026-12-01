@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "jdelgadillo.radios",
+  "name": "Radio Adapters",
+  "version": "1.0.0",
+  "author": "jdelgadillo",
+  "license": "MIT",
+  "description": "Manage and switch between built-in and USB Wi-Fi and Bluetooth adapters from the Omarchy bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Radio Adapters",
+    "description": "Enable, disable, or switch between motherboard and USB Wi-Fi/Bluetooth adapters.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {},
+    "schema": []
+  }
+}

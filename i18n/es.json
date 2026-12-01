@@ -1,0 +1,14 @@
+{
+  "title": "Adaptadores Radio",
+  "preset.usb": "Solo USB",
+  "preset.internal": "Placa madre",
+  "preset.all": "Ambos",
+  "section.bluetooth": "Bluetooth",
+  "section.wifi": "Wi-Fi",
+  "source.usb": "USB",
+  "source.internal": "Placa madre",
+  "state.hardBlocked": "Bloqueado por hardware",
+  "empty": "No se encontraron adaptadores inalámbricos",
+  "tooltip.prefix": "Radios: %1",
+  "tooltip.none": "Radios: todos apagados"
+}
